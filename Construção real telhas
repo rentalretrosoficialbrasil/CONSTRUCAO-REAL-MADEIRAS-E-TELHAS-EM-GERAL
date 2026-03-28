@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construção Real Madeiras e Telhas em Geral</title>
+    
+    <!-- Tailwind CSS para Estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        madeira: '#8B5A2B', /* Marrom Madeira */
+                        telha: '#C04000',   /* Laranja/Vermelho Telha (Terracota) */
+                        escuro: '#1F2937',
+                        claro: '#F3F4F6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos customizados rápidos -->
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-hero {
+            background-image: linear-gradient(rgba(31, 41, 55, 0.8), rgba(31, 41, 55, 0.8)), url('https://images.unsplash.com/photo-1505086810243-d92e864cd2e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-claro text-escuro flex flex-col min-h-screen">
+
+    <!-- Cabeçalho / Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo / Nome da Empresa -->
+                <div class="flex-shrink-0 flex items-center">
+                    <svg class="h-8 w-8 text-madeira mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                    </svg>
+                    <a href="#" class="font-bold text-xl md:text-2xl text-escuro tracking-tight">
+                        CONSTRUÇÃO <span class="text-madeira">REAL</span>
+                    </a>
+                </div>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-madeira transition-colors font-medium">Início</a>
+                    <a href="#produtos" class="text-gray-600 hover:text-madeira transition-colors font-medium">Produtos</a>
+                    <a href="#sobre" class="text-gray-600 hover:text-madeira transition-colors font-medium">Sobre Nós</a>
+                    <a href="#contato" class="text-gray-600 hover:text-madeira transition-colors font-medium">Contato</a>
+                </nav>
+
+                <!-- Botão Orçamento Desktop -->
+                <div class="hidden md:flex">
+                    <a href="#contato" class="bg-telha hover:bg-orange-700 text-white px-5 py-2 rounded-md font-semibold transition-colors shadow-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-escuro focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
+            <a href="#inicio" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-madeira font-medium">Início</a>
+            <a href="#produtos" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-madeira font-medium">Produtos</a>
+            <a href="#sobre" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-madeira font-medium">Sobre Nós</a>
+            <a href="#contato" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-madeira font-medium">Contato</a>
+            <div class="px-4 mt-2">
+                <a href="#contato" class="block text-center bg-telha text-white px-5 py-3 rounded-md font-semibold">
+                    Solicitar Orçamento
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="inicio" class="bg-hero h-[80vh] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+                Qualidade e Resistência <br class="hidden md:block">para a sua Obra.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl">
+                As melhores madeiras e telhas com o melhor preço da região. Estruturas fortes começam com materiais de confiança.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 md:justify-start justify-center">
+                <a href="#produtos" class="bg-madeira hover:bg-yellow-800 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors shadow-lg">
+                    Ver Nossos Produtos
+                </a>
+                <a href="#contato" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-escuro px-8 py-4 rounded-md font-bold text-lg transition-colors">
+                    Fale Conosco
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Produtos -->
+    <section id="produtos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-escuro mb-4">Nossos Principais Materiais</h2>
+                <div class="h-1 w-20 bg-telha mx-auto rounded"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Trabalhamos com uma ampla variedade de materiais para garantir que o seu telhado e a sua estrutura sejam duradouros e seguros.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Madeiras -->
+                <div class="bg-claro rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.unsplash.com/photo-1518002054494-3a6f94352e9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Madeiras para construção" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-escuro mb-2">Madeiras para Estrutura</h3>
+                        <p class="text-gray-600 mb-4">Vigas, caibros, ripas, pranchas e pontaletes de alta qualidade e resistência para o seu projeto.</p>
+                        <a href="#contato" class="text-madeira font-semibold hover:text-yellow-800 flex items-center">
+                            Cotar Preço 
+                            <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Telhas -->
+                <div class="bg-claro rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.unsplash.com/photo-1628185012574-0f1e0df12ab8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Telhas diversas" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-escuro mb-2">Telhas em Geral</h3>
+                        <p class="text-gray-600 mb-4">Telhas de cerâmica, fibrocimento, esmaltadas e galvanizadas. Diversos modelos e cores.</p>
+                        <a href="#contato" class="text-madeira font-semibold hover:text-yellow-800 flex items-center">
+                            Cotar Preço 
+                            <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Acessórios -->
+                <div class="bg-claro rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                    <img src="https://images.unsplash.com/photo-1542013936693-884638332954?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Acessórios para telhado" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-escuro mb-2">Acessórios e Acabamentos</h3>
+                        <p class="text-gray-600 mb-4">Pregos, parafusos, mantas térmicas, calhas, rufos e impermeabilizantes para proteção completa.</p>
+                        <a href="#contato" class="text-madeira font-semibold hover:text-yellow-800 flex items-center">
+                            Cotar Preço 
+                            <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre a Empresa -->
+    <section id="sobre" class="py-20 bg-claro">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Nossa Empresa" class="rounded-xl shadow-lg w-full object-cover h-[400px]">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-escuro mb-4">Sobre a Nossa Empresa</h2>
+                    <div class="h-1 w-20 bg-madeira mb-6"></div>
+                    <p class="text-gray-700 text-lg mb-4">
+                        A <strong>Construção Real Madeiras e Telhas em Geral</strong> nasceu com o objetivo de fornecer os melhores materiais para construtores, arquitetos e clientes finais.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-6">
+                        Com anos de experiência no mercado, selecionamos rigorosamente nossos fornecedores para garantir que a madeira que sustenta o seu telhado e as telhas que protegem o seu lar tenham a durabilidade e a segurança que sua família merece.
+                    </p>
+
+                    <!-- Destaque de Números da Empresa -->
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-t-4 border-madeira text-center flex flex-col justify-center">
+                            <span class="block text-3xl md:text-4xl font-bold text-escuro mb-1">+7</span>
+                            <span class="text-xs md:text-sm text-gray-600 font-bold uppercase tracking-wider">Anos de<br>Empresa</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border-t-4 border-telha text-center flex flex-col justify-center">
+                            <span class="block text-3xl md:text-4xl font-bold text-escuro mb-1">+8.000</span>
+                            <span class="text-xs md:text-sm text-gray-600 font-bold uppercase tracking-wider">Clientes<br>Satisfeitos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg border-l-4 border-telha shadow-sm">
+                        <h4 class="font-bold text-escuro text-lg mb-2">Dados da Empresa:</h4>
+                        <p class="text-gray-600"><strong>Razão Social:</strong> CONSTRUCAO REAL MADEIRAS E TELHAS EM GERAL</p>
+                        <p class="text-gray-600 font-mono mt-1 text-lg"><strong>CNPJ:</strong> 27.926.356/0001-07</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section id="contato" class="py-20 bg-escuro text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Faça um Orçamento Sem Compromisso</h2>
+                <div class="h-1 w-20 bg-telha mx-auto rounded"></div>
+                <p class="mt-4 text-gray-300 max-w-2xl mx-auto">Nossa equipe está pronta para atender o seu projeto e oferecer as melhores condições de pagamento e entrega.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Informações de Contato -->
+                <div class="space-y-8">
+                    <div class="flex items-start">
+                        <div class="bg-madeira p-3 rounded-full mr-4">
+                            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">Telefone / WhatsApp</h4>
+                            <p class="text-gray-300 text-lg">(11) 94980-7764</p>
+                            <a href="https://wa.me/5511949807764" target="_blank" class="text-telha hover:text-orange-400 font-medium text-sm mt-1 inline-block">Chamar no WhatsApp &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="bg-madeira p-3 rounded-full mr-4">
+                            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">E-mail</h4>
+                            <p class="text-gray-300">contato@construcaoreal.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="bg-madeira p-3 rounded-full mr-4">
+                            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">Endereço</h4>
+                            <p class="text-gray-300">Avenida Cristovão Colombo, 55<br>Jardim Algodoal - Piracicaba/SP<br>CEP: 13405-459</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário Simples -->
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="nome" class="block text-sm font-medium text-gray-300 mb-1">Seu Nome</label>
+                            <input type="text" id="nome" class="w-full px-4 py-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-telha focus:ring-1 focus:ring-telha" placeholder="João da Silva">
+                        </div>
+                        <div>
+                            <label for="telefone" class="block text-sm font-medium text-gray-300 mb-1">Telefone/WhatsApp</label>
+                            <input type="tel" id="telefone" class="w-full px-4 py-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-telha focus:ring-1 focus:ring-telha" placeholder="(11) 99999-9999">
+                        </div>
+                        <div>
+                            <label for="mensagem" class="block text-sm font-medium text-gray-300 mb-1">O que você precisa?</label>
+                            <textarea id="mensagem" rows="4" class="w-full px-4 py-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:outline-none focus:border-telha focus:ring-1 focus:ring-telha" placeholder="Descreva os materiais ou tamanho da obra..."></textarea>
+                        </div>
+                        <button type="button" onclick="alert('Funcionalidade de envio a ser conectada com seu e-mail ou WhatsApp no código final.')" class="w-full bg-telha hover:bg-orange-700 text-white font-bold py-3 px-4 rounded-md transition-colors mt-2">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-gray-400 py-10 border-t border-gray-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white tracking-tight mb-2">CONSTRUÇÃO <span class="text-madeira">REAL</span></h3>
+                    <p class="text-sm mt-1">Madeiras e Telhas em Geral</p>
+                    <p class="text-sm mt-1 font-mono text-gray-500">CNPJ: 27.926.356/0001-07</p>
+                </div>
+                
+                <div class="text-sm text-center md:text-right">
+                    <p>&copy; <span id="year"></span> Construção Real. Todos os direitos reservados.</p>
+                    <p class="mt-1">Desenvolvido para hospedar no GitHub Pages.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para funcionalidades básicas -->
+    <script>
+        // Atualiza o ano automaticamente no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Funcionalidade do Menu Mobile
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
